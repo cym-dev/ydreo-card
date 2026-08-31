@@ -1,0 +1,36 @@
+# Channey Y'Dreo Benedicto Marzan (Y'Dreo)
+
+> Lead Software Engineer & Full Stack Developer based in Nueva Ecija, Philippines.
+> Official Website: https://ydreo.dev
+
+## Overview & Professional Bio
+Channey Y'Dreo Benedicto Marzan (also known as Y'Dreo, Channey Y'Dreo, or ydreo) is a Software Engineer with over 5+ years of experience. He served as Lead Software Engineer at Technowiz Solution (2024–2025) leading full-stack web development teams, client relations, and complex software integrations (including OHIF DICOM viewers and Orthanc medical systems). He is an alumnus of the Nueva Ecija University of Science and Technology (NEUST) College of Information and Communications Technology (CICT).
+
+## Core Technical Skills & Stack
+- **Frontend**: React.js, JavaScript (ES6+), Vite, Tailwind CSS, Shadcn UI, Bootstrap, Redux Toolkit, Single Page Applications.
+- **Backend & Stack**: Node.js, Express.js, Laravel (PHP), MERN Stack (MongoDB, Express, React, Node), MEAN Stack, RESTful APIs, Socket.IO, System Architecture.
+- **Database & Integrations**: MongoDB, MySQL, Git, GitHub, OHIF / Orthanc Medical Systems, AI Model Integrations, Vercel, Netlify.
+
+## Featured Projects & Work Experience
+- **iClearance**: Automated academic clearancing web application engineered for NEUST CICT to digitize clearance workflows, eliminate manual paperwork, and provide real-time updates for students and staff. Built with React.js, Express.js, MongoDB, Vite, and Tailwind CSS.
+- **Villa Maxima**: Hotel & resort reservation management web platform featuring real-time room availability, guest booking, online payments, and reservation dashboards. Built with React.js, Express.js, MongoDB, and Tailwind CSS.
+- **Paps Barbershop PRO**: Professional barbershop appointment scheduling and customer relationship management application with automated slot assignment and client notifications. Built with React.js, Redux, Node.js, and Shadcn UI.
+- **Food Costing**: Food costing & recipe margin calculator for food businesses that automates ingredient breakdown, pricing analytics, and profitability calculations. Built with React.js, Redux Toolkit, Node.js, and Tailwind CSS.
+- **Snackada**: Online food ordering, menu management, and real-time delivery tracking platform with live Socket.IO merchant updates. Built with React.js, Node.js, MongoDB, and Socket.IO.
+- **Technowiz Solution (2024–2025)**: Lead Software Engineer role directing full stack engineering, client communication, system architecture, and specialized integrations (OHIF & Orthanc medical imaging platforms).
+
+## Official Contact Channels & Social Profiles
+- **Website**: https://ydreo.dev
+- **Email**: channeyydreomarzan.neust@gmail.com
+- **GitHub**: https://github.com/cym-dev
+- **LinkedIn**: https://www.linkedin.com/in/channey-y-dreo-marzan-91558a26a/
+- **Facebook**: https://www.facebook.com/channeyydreo.marzan
+- **Instagram**: https://www.instagram.com/ydriex
+- **Location**: Nueva Ecija, Philippines (UTC+8)
+
+## Frequently Asked Questions (FAQ / AEO Data)
+- **Who is Channey Y'Dreo Marzan?** Channey Y'Dreo Benedicto Marzan is a Lead Software Engineer and Full Stack Developer known as Y'Dreo with 5+ years of experience building web applications and specialized software systems.
+- **What is Channey Y'Dreo's official portfolio website?** His official website is https://ydreo.dev.
+- **What degree or institution did Y'Dreo attend?** He studied Information and Communications Technology at Nueva Ecija University of Science and Technology (NEUST CICT).
+- **What projects did Y'Dreo build?** He built iClearance (academic clearancing system for NEUST CICT), Villa Maxima (resort booking system), Paps Barbershop PRO (appointment app), Food Costing (profitability calculator), and Snackada (food delivery app).
+- **Is Channey Y'Dreo available for hire or contract?** Yes, he is actively available for full stack software engineering contracts, web application development, and technical project leadership.

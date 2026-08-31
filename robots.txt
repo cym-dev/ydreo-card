@@ -1,0 +1,29 @@
+# Robots.txt for Channey Y'Dreo Benedicto Marzan (https://ydreo.dev)
+# Optimized for Search Engine Optimization (SEO) & Answer Engine Optimization (AEO)
+
+User-agent: *
+Allow: /
+Disallow:
+
+# AI Search Engine Crawlers (AEO / LLMs)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap & LLMs Knowledge Files
+Sitemap: https://ydreo.dev/sitemap.xml
+Link: https://ydreo.dev/llms.txt
