@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Channey Y'dreo Marzan
+N:Marzan;Channey;Y'dreo;;
+NICKNAME:Y'dreo
+TITLE:Software Engineer
+EMAIL;TYPE=INTERNET,PREF:channeyydreomarzan.neust@gmail.com
+URL:https://ydreo.dev
+URL:https://card.ydreo.dev
+URL;TYPE=GitHub:https://github.com/cym-dev
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/channey-y-dreo-marzan-91558a26a/
+ADR;TYPE=WORK:;;;Cabanatuan;Nueva Ecija;;Philippines
+NOTE:Web and mobile apps for businesses and communities.
+END:VCARD

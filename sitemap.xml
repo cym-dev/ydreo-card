@@ -4,8 +4,8 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
                             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
     <url>
-        <loc>https://ydreo.dev/</loc>
-        <lastmod>2026-09-01</lastmod>
+        <loc>https://card.ydreo.dev/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
