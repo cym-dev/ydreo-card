@@ -23,7 +23,7 @@
     <meta property="og:url" content="https://card.ydreo.dev">
     <meta property="og:title" content="Channey Y'dreo Marzan - Software Engineer">
     <meta property="og:description" content="Save contact details for Channey Y'dreo Marzan, a software engineer in Cabanatuan, Nueva Ecija, Philippines. Explore his web and mobile apps.">
-    <meta property="og:image" content="https://card.ydreo.dev/assets/images/profile.jpg">
+    <meta property="og:image" content="https://card.ydreo.dev/assets/images/preview.jpg">
     <meta property="profile:first_name" content="Channey">
     <meta property="profile:last_name" content="Marzan">
     <meta property="profile:username" content="ydreo">
@@ -33,7 +33,7 @@
     <meta property="twitter:url" content="https://card.ydreo.dev">
     <meta property="twitter:title" content="Channey Y'dreo Marzan - Digital Contact Card">
     <meta property="twitter:description" content="Save contact details for Channey Y'dreo Marzan, a software engineer in Cabanatuan, Nueva Ecija, Philippines. Explore his web and mobile apps.">
-    <meta property="twitter:image" content="https://card.ydreo.dev/assets/images/profile.jpg">
+    <meta property="twitter:image" content="https://card.ydreo.dev/assets/images/preview.jpg">
 
     <!-- Schema.org Combined JSON-LD Graph for Google Search (SEO) & AI Answer Engines (AEO) -->
     <script type="application/ld+json">
@@ -146,14 +146,16 @@
     }
     </script>
 
-    <!-- Stylesheet -->
+    <link rel="icon" href="assets/images/yd-monogram.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/images/icon-192.png">
+    <link rel="manifest" href="manifest.webmanifest">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
     <header>
         <div class="cover">
-            <a href="https://ydreo.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10q1 2 0 4M8 7q3 5 0 10M12 4q5 8 0 16M16 2q7 10 0 20"/></svg> ydreo.dev</a>
+            <a href="https://ydreo.dev"><img src="assets/images/yd-monogram.svg" width="36" height="36" alt=""> ydreo.dev</a>
         </div>
         <div class="identity">
             <img src="assets/images/profile.jpg" alt="Channey Y'dreo Marzan" width="104" height="104">
@@ -180,17 +182,19 @@
         <p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg> Cabanatuan, Nueva Ecija, Philippines</p>
     </header>
 
-    <div class="actions">
-        <a class="primary" href="assets/contact/channey.vcf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12.5 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M16 10h6m-3-3v6"/></svg> Save contact</a>
-        <button id="qr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4M14 20v1M21 14v.1"/></svg> QR code</button>
-        <button id="share" aria-label="Share card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M6 10H4v11h16V10h-2"/></svg></button>
-    </div>
+    <div class="dock">
+        <div class="actions">
+            <a class="primary" href="assets/contact/channey.vcf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12.5 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M16 10h6m-3-3v6"/></svg> Save contact</a>
+            <button id="qr" aria-label="Show contact QR code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4M14 20v1M21 14v.1"/></svg> QR code</button>
+            <button id="share" aria-label="Share card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M6 10H4v11h16V10h-2"/></svg></button>
+        </div>
 
-    <nav aria-label="Card sections">
-        <button aria-controls="connect" aria-pressed="true">Connect</button>
-        <button aria-controls="work" aria-pressed="false">Work</button>
-        <button aria-controls="payments" aria-pressed="false">Payments</button>
-    </nav>
+        <nav aria-label="Card sections">
+            <button aria-controls="connect" aria-pressed="true">Connect</button>
+            <button aria-controls="work" aria-pressed="false">Work</button>
+            <button aria-controls="payments" aria-pressed="false">Payments</button>
+        </nav>
+    </div>
     <section id="connect" aria-label="Contact links" class="links">
         <div class="email">
             <a href="mailto:channeyydreomarzan.neust@gmail.com">
@@ -199,6 +203,10 @@
             </a>
             <button id="copyEmail" aria-label="Copy email address"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h12v12H9zM15 5V3H3v12h2"/></svg></button>
         </div>
+        <a href="https://m.me/channeyydreo.marzan">
+            <i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.3 2 2 6.1 2 11.7c0 3.1 1.4 5.8 3.7 7.5l.2 2.6 3.1-1a11 11 0 0 0 3 .5c5.7 0 10-4.1 10-9.6S17.7 2 12 2ZM6 15l4.7-5 3.1 2.2L18 9l-4.7 5-3.1-2.2Z" fill-rule="evenodd"/></svg></i>
+            <span>Messenger<small>Message me directly</small></span>
+        </a>
         <a href="https://ydreo.dev">
             <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2q-8 10 0 20 8-10 0-20"/></svg></i>
             <span>Portfolio<small>ydreo.dev</small></span>
@@ -229,17 +237,22 @@
             </a>
     </section>
     <section id="work" hidden>
+        <h2>Work with me</h2>
+        <p>I build websites, mobile apps and business tools. I also connect existing systems through APIs and automate tasks with AI.</p>
+        <div class="inquiry">
+            <a href="mailto:channeyydreomarzan.neust@gmail.com?subject=Project%20inquiry&amp;body=Hi%20Channey%2C%0A%0AI%27d%20like%20to%20discuss%20">Discuss a project</a>
+            <a href="https://ydreo.dev/#services">View services ↗</a>
+        </div>
         <h2>Selected work</h2>
-        <p>I build web and mobile apps for businesses and communities.</p>
         <div class="links">
-            <a href="https://playbolt.online"><span>Playbolt<small>Badminton and pickleball matches, verified courts and season standings.</small></span></a>
-            <a href="https://resort.ydreo.dev"><span>Villa Maxima<small>Resort stays and event bookings in Cabanatuan.</small></span></a>
-            <a href="https://gym.ydreo.dev"><span>Forge<small>Gym check-ins, memberships and checkout.</small></span></a>
-            <a href="https://das.ydreo.dev"><span>Dental Suite<small>Clinic management across multiple branches.</small></span></a>
-            <a href="https://petid.ydreo.dev"><span>PetId<small>Pet tags that link to owner profiles when scanned.</small></span></a>
-            <a href="https://ydcentral.ydreo.dev"><span>YDCentral<small>Project requests for custom software.</small></span></a>
-            <a href="https://kwatro.ydreo.dev"><span>Kwatro<small>Portfolio and services for a software agency.</small></span></a>
-            <a href="https://barber.ydreo.dev"><span>Barber Booking<small>Browse barber services and book appointments.</small></span></a>
+            <a href="https://playbolt.online"><img src="assets/projects/playbolt.webp" width="100" height="64" alt=""><span>Playbolt<small>Badminton and pickleball matches, verified courts and season standings.</small></span></a>
+            <a href="https://resort.ydreo.dev"><img src="assets/projects/villa-maxima.webp" width="100" height="64" alt=""><span>Villa Maxima<small>Resort stays and event bookings in Cabanatuan.</small></span></a>
+            <a href="https://gym.ydreo.dev"><img src="assets/projects/forge-preview.webp" width="100" height="64" alt=""><span>Forge<small>Gym check-ins, memberships and checkout.</small></span></a>
+            <a href="https://das.ydreo.dev"><img src="assets/projects/das.webp" width="100" height="64" alt=""><span>Dental Suite<small>Clinic management across multiple branches.</small></span></a>
+            <a href="https://petid.ydreo.dev"><img src="assets/projects/petid.webp" width="100" height="64" alt=""><span>PetId<small>Pet tags that link to owner profiles when scanned.</small></span></a>
+            <a href="https://ydcentral.ydreo.dev"><img src="assets/projects/ydcentral.webp" width="100" height="64" alt=""><span>YDCentral<small>Project requests for custom software.</small></span></a>
+            <a href="https://kwatro.ydreo.dev"><img src="assets/projects/kwatro.webp" width="100" height="64" alt=""><span>Kwatro<small>Portfolio and services for a software agency.</small></span></a>
+            <a href="https://barber.ydreo.dev"><img src="assets/projects/paps-barbershop.webp" width="100" height="64" alt=""><span>Barber Booking<small>Browse barber services and book appointments.</small></span></a>
         </div>
         <h2>Experience</h2>
         <p>At Identity Dental, I led the team that built seven applications in two months. At iCopy, I worked on medical imaging with Orthanc and OHIF.</p>
@@ -250,11 +263,11 @@
     </section>
     <section id="payments" hidden>
         <h2>Payment QR codes</h2>
-        <p>Choose where to send your payment to Channey Y'dreo Marzan.</p>
+        <p>Choose a bank or wallet to see my QR code.</p>
         <div class="links">
-            <a href="assets/payments/gcash.png" aria-haspopup="dialog"><i aria-hidden="true">G</i><span>GCash</span></a>
-            <a href="assets/payments/gotyme.png" aria-haspopup="dialog"><i aria-hidden="true">Go</i><span>GoTyme Bank</span></a>
-            <a href="assets/payments/maribank.png" aria-haspopup="dialog"><i aria-hidden="true">M</i><span>MariBank</span></a>
+            <a href="assets/payments/gcash.png" aria-haspopup="dialog"><img src="assets/images/gcash.png" width="44" height="44" alt=""><span>GCash</span></a>
+            <a href="assets/payments/gotyme.png" aria-haspopup="dialog"><img src="assets/images/gotyme.png" width="44" height="44" alt=""><span>GoTyme Bank</span></a>
+            <a href="assets/payments/maribank.png" aria-haspopup="dialog"><img src="assets/images/maribank.png" width="44" height="44" alt=""><span>MariBank</span></a>
         </div>
     </section>
     <footer>Channey Y'dreo Marzan</footer>
@@ -273,9 +286,13 @@
     <p>Channey Y'dreo Marzan</p>
     <img width="312" height="312" alt="InstaPay payment QR">
     <p>Scan with another phone or save the QR to use in your banking app. Check the recipient before sending.</p>
-    <a class="primary" download>Save QR image</a>
+    <div class="payment-actions">
+        <a class="primary" download>Save QR image</a>
+        <button id="sharePayment">Share QR</button>
+    </div>
+    <p id="paymentStatus" role="status"></p>
 </dialog>
-<div role="status"></div>
+<div id="notice" role="status"></div>
 <script src="script.js"></script>
 </body>
 </html>
